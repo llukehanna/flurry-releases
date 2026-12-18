@@ -1,2 +1,1 @@
-# flurry-releases
-Release builds of Flurry
+Release builds of Flurry. Source is private.
