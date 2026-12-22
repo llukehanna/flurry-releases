@@ -27,14 +27,14 @@ If you open it straight from Downloads, Flurry asks you to move it to Applicatio
 ## First things to try
 
 - **Snow on or off:** the snowflake menu, or Ctrl+Option+S on Mac and Ctrl+Alt+S on Windows.
-- **Behind your windows:** Position › Behind windows puts the snow on the desktop, under your apps.
+- **Where the snow falls:** it starts behind your windows, on the desktop. Move or minimize a window to see it. Position › In front of windows puts it over everything.
 - **Wallpapers:** open Wallpapers… from the menu and press **Download Wallpapers** to fetch the Christmas collection (up to 10 GB, in the background). Pick one and press Apply, or Shuffle.
 - **Settings…** has everything else: snow amount, wind, piles, when to pause, and launch at login.
 
 ## If something goes wrong
 
 - **Windows Defender quarantined it:** restore it from Windows Security › Protection history.
-- **No snow:** check the menu for a "Paused" line. Snow pauses on battery (turn off Pause on Battery in the menu to keep it falling), during calls, and when the screen locks.
+- **No snow:** the snow is behind your windows unless you chose In front, so move a window aside first. Then check the menu for a "Paused" line. Snow pauses on battery (turn off Pause on Battery in the menu to keep it falling), during calls, and when the screen locks.
 
 ## Uninstall
 
