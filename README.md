@@ -28,18 +28,18 @@ If you open it straight from Downloads, Flurry asks you to move it to Applicatio
 
 - **Snow on or off:** the snowflake menu, or Ctrl+Option+S on Mac and Ctrl+Alt+S on Windows.
 - **Where the snow falls:** it starts behind your windows, on the desktop. Move or minimize a window to see it. Position › In front of windows puts it over everything.
-- **Wallpapers:** open Wallpapers… from the menu and press **Download Wallpapers** to fetch the Christmas collection (up to 10 GB, in the background). Pick one and press Apply, or Shuffle.
+- **Wallpapers:** open Wallpapers… from the menu and click **Download 300 pictures (about 400 MB)**, or **Download everything (up to 10 GB)**. You can close the window while it downloads. Pick a picture and click Apply, or Shuffle.
 - **Settings…** has everything else: snow amount, wind, piles, when to pause, and launch at login.
 
 ## If something goes wrong
 
 - **Windows Defender quarantined it:** restore it from Windows Security › Protection history.
-- **No snow:** the snow is behind your windows unless you chose In front, so move a window aside first. Then check the menu for a "Paused" line. Snow pauses on battery (turn off Pause on Battery in the menu to keep it falling), during calls, and when the screen locks.
+- **No snow:** the snow is behind your windows unless you chose In front, so move a window aside first. Then check the menu for a "Paused" line. Snow pauses on battery (turn off Pause on Battery in the menu to keep it falling), while your camera is on, and when the screen locks.
 
 ## Uninstall
 
-**Mac:** untick Launch at Login in the menu, quit Flurry, then drag Flurry from Applications to the Trash. To remove its settings and saved snow too, delete `~/Library/Application Support/Flurry`, `~/Library/Caches/com.lukeghanna.Flurry` and `~/Library/Preferences/com.lukeghanna.Flurry.plist` (in Finder, Go › Go to Folder…).
+**Mac:** click the snowflake, open **Settings… › General** and click **Uninstall Flurry…**. Then drag Flurry from Applications to the Trash.
 
-**Windows:** untick Launch at Login in the tray menu, quit Flurry, then delete `%LOCALAPPDATA%\Programs\Flurry` (the app), the Flurry shortcut in the Start menu, `%LOCALAPPDATA%\Flurry` (logs, thumbnails and snow piles), `%APPDATA%\Flurry` (settings) and `%TEMP%\.net\Flurry`. Paste each path into File Explorer's address bar.
+**Windows:** open Windows **Settings › Apps › Installed apps**, find Flurry and choose **Uninstall**. Or open Flurry's own **Settings… › General** and click **Uninstall Flurry…**.
 
-Downloaded wallpapers are in `Pictures/Flurry Wallpapers` in your home folder. Delete that folder too if you don't want them, but its `Mine` folder holds your own pictures.
+Flurry asks before it removes anything. If you downloaded wallpapers, it also asks whether to delete them; it keeps them unless you say otherwise. It never deletes your own pictures in `Pictures/Flurry Wallpapers/Mine`.
